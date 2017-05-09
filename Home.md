@@ -8,3 +8,4 @@ This wiki is a supplementary documentation of the build-in help browser. It is s
 * [Log File](logs)
 * [About EffortLog](about)
 * [Changelog](changelog)
+* [Help the development of EffortLog](contributing)
