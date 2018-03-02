@@ -73,7 +73,6 @@ performance measure is displayed. The respective activities of a date
 can be viewed by clicking on the date in the first column of the viewer
 and can be hidden by clicking it again. A close button is located in the
 lower right of the window. Note that this window holds a viewer only. No
-changes to the underlying log file can be made. The log file viewer is
-depicted in +@fig:log_viewer.
+changes to the underlying log file can be made. The log file viewer can look like the following:
 
 ![The log file viewer.](https://github.com/julianmi/effort-log/blob/master/doc/images/log_viewer.png)
