@@ -1,11 +1,9 @@
-Main program
-============
+# Main program
 
 The main program of Effort Log is a simple window providing the user
 with information about the running logging.
 
-Elements of the Main Window
----------------------------
+## Elements of the Main Window
 
 The main window in EffortLog consists of various elements which
 described in detail below. Its main purpose is to maintain a simple
@@ -52,15 +50,14 @@ A statusbar in the lower part of the main window provides the user with
 information about the running program. The statusbar displays a message
 with the following information:
 
--   Indicator if the program is running.
--   A timer in form of a progress bar until the next event.
--   The time of the next scheduled logging event.
+* Indicator if the program is running.
+* A timer in form of a progress bar until the next event.
+* The time of the next scheduled logging event.
 
 This message can be overwritten by tooltips when hovering with the mouse
 pointer over a button.
 
-Elements of the Log File Viewer
--------------------------------
+## Elements of the Log File Viewer
 
 The log file viewer consists of a convenient tree view to allow for a
 quick overview over preject's activities and milestones during the

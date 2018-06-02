@@ -1,4 +1,4 @@
-Welcome to the EffortLog wiki!
+# Welcome to the EffortLog wiki
 
 This wiki is a supplementary documentation of the build-in help browser. It is structured as follows:
 

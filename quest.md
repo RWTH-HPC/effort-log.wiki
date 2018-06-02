@@ -67,30 +67,22 @@ milestone.
 
 The are three buttons in the lower part of the window:
 
--   Skip: If the user hits this button the current logging event will be
-    skipped and the user is presented with the main program. The timer
-    until the next event will be reset to the specified logging
-    interval. Hotkey: **q**
--   Read Log: Opens a view on the logging events of the current project.
-    See [Elements of the Log File Viewer](#elemts-of-the-log-file-viewer) 
-    for additional information on the viewer.
--   Finish: If the user finished all input he or she can hit this button
-    to save the current logging event and return to the main program.
-    The timer until the next event will be reset to the specified
-    logging interval. Hotkey: **f**
+* Skip: If the user hits this button the current logging event will be skipped and the user is presented with the main program. The timer until the next event will be reset to the specified logging interval. Hotkey: **q**
+* Read Log: Opens a view on the logging events of the current project. See [Elements of the Log File Viewer](#elemts-of-the-log-file-viewer) for additional information on the viewer.
+* Finish: If the user finished all input he or she can hit this button to save the current logging event and return to the main program. The timer until the next event will be reset to the specified logging interval. Hotkey: **f**
 
 ## How to Answer the Questionnaire
 
 There are some default activities to choose:
 
--   Break
--   Thinking
--   Serial
--   Parallelizing
--   Testing
--   Debugging
--   Tuning
--   Experimenting
+* Break
+* Thinking
+* Serial
+* Parallelizing
+* Testing
+* Debugging
+* Tuning
+* Experimenting
 
 To get the results of the logs as accurate as possible please only
 choose an activity from this list if it falls under this category. If
