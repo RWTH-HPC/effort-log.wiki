@@ -1,5 +1,9 @@
-# Change log
+# Changelog
 
+* 0.9.5 (January 2019): 
+  * Bug fix:               Missing visual updates to project settings
+  * Bug fix:               Wrong type when importing project files
+  * Bug fix:               Segfault when pressing "Log current efforts"
 * 0.9.4 (June 2018):
   * Added feature: Questionnaires remember characteristics of last performance measurement
   * Bug fix:               Improved scaling on high-DPI displays
